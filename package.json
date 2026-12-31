@@ -34,5 +34,13 @@
     "claude-code",
     "cli",
     "catalog"
-  ]
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZamohtX/painel-skills.git"
+  },
+  "homepage": "https://github.com/ZamohtX/painel-skills#readme",
+  "bugs": {
+    "url": "https://github.com/ZamohtX/painel-skills/issues"
+  }
 }

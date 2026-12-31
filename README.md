@@ -65,7 +65,14 @@ alcanca o disco. `PAINEL_SKILLS_HOME` muda essa pasta.
 ## Instalar
 
 ```
-claude plugin install painel-skills --marketplace <esta pasta> --scope user
+/plugin marketplace add ZamohtX/painel-skills
+/plugin install painel-skills@painel-skills
+```
+
+Ou, da linha de comando:
+
+```
+claude plugin install painel-skills --marketplace ZamohtX/painel-skills --scope user
 ```
 
 Carrega em toda sessao. Para remover: `claude plugin uninstall painel-skills`.
