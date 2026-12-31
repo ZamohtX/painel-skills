@@ -1,0 +1,3 @@
+# LF em tudo. cli/skills.mjs tem shebang: com CRLF o kernel do Linux le
+# "/usr/bin/env node\r" e nao acha o interpretador.
+* text=auto eol=lf

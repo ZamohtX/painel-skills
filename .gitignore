@@ -1,0 +1,11 @@
+node_modules/
+*.bak
+*.log
+.DS_Store
+
+# O motor escreve os tipos dele aqui quando carrega o plugin.
+.claude-plugin/types/
+
+# O cache do catalogo e a contagem de uso ficam em ~/.painel-skills,
+# mas PAINEL_SKILLS_HOME pode apontar para ca.
+.painel-skills/

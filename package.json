@@ -1,0 +1,38 @@
+{
+  "name": "painel-skills",
+  "version": "0.5.0",
+  "description": "Navega skills por categoria: plugin do Claude Code e navegador de linha de comando para qualquer ferramenta.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "painel-skills": "./cli/skills.mjs",
+    "skills": "./cli/skills.mjs"
+  },
+  "files": [
+    "cli/find.mjs",
+    "cli/catalog.mjs",
+    "cli/topics.mjs",
+    "cli/order.mjs",
+    "cli/order.d.mts",
+    "cli/usage.mjs",
+    "cli/files.mjs",
+    "cli/run.mjs",
+    "cli/mcp.mjs",
+    "cli/install.mjs",
+    "cli/skills.mjs",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test cli/tests/run.mjs",
+    "gen": "node cli/gen-topics.mjs"
+  },
+  "keywords": [
+    "skills",
+    "claude-code",
+    "cli",
+    "catalog"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "painel-skills",
+  "version": "0.2.0",
+  "description": "Painel navegavel de skills, agrupadas por categoria, com classificacao automatica.",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
